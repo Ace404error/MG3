@@ -1,5 +1,5 @@
 using System.Reflection.Metadata.Ecma335;
-using UnityEditor.ShaderGraph.Internal;
+//using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 
 public class Timer : MonoBehaviour
@@ -25,15 +25,15 @@ public class Timer : MonoBehaviour
     //      should start with.
     // It does not have any output.
     // 
-    public void startTimer(float x)
+    public void BeginTimer(float startTime)
     {
     // Inside the method here, set the value of our timer member variable to
     // the countdown start time parameter.
     //note- semicolons dont need to be added at end of method declaration
-    timeLeft = x;
+    timeLeft = startTime;
 
     }
-}
+
 // STEP 2 -----------------------------------------------------------------
 
 // STEP 3 -----------------------------------------------------------------
@@ -45,16 +45,17 @@ public class Timer : MonoBehaviour
 //
 // The method's name is a built-in one from Unity that runs EVERY FRAME.
 // It has no input or output.
-//
-private void timePassed();
-    {
+
+private void Update()
+{
     // Time.deltaTime is a variable provided to us by Unity that represents
     //      how much time has passed since the last frame.
     // In this method body, use Time.deltaTime to decrease the the value of 
     //      our timer member variable every frame.
-    Time.deltaTime -= 1;
 
-    }
+    timeLeft -= Time.deltaTime;
+
+}
 
 // This method can be used to check the value of your time member variable.
 public float GetTimeLeft()
@@ -62,7 +63,7 @@ public float GetTimeLeft()
     // STEP 4 -------------------------------------------------------------
     // REPLACE this line with a new line of code that reutrns the value of
     //      your time member variable.     
-    return Timer.timeLeft;
+    return timeLeft;
         // STEP 4 -------------------------------------------------------------
     }
 
@@ -71,8 +72,13 @@ public float GetTimeLeft()
     //      variable is out of time.
     // Other classes can CALL this method to check if the timer is up.
     // It should be public, and has no input.
-    
+    public bool IsFinished() {
+    if (timeLeft <= 0) {
+        return true;
+    }
+    else return false;
+}
 
 
     // STEP 5 -----------------------------------------------------------------
-//}
+}

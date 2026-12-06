@@ -278,6 +278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &127212889
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -385,6 +386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &136727592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -759,7 +761,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimerText
   _gameOverText: {fileID: 116786202}
   _player: {fileID: 1121706586}
-  _maxGameTime: 30
+  _maxGameTime: 60
   _timerDisplay: {fileID: 158088514}
   _gameTimer: {fileID: 158088517}
 --- !u!114 &158088517
@@ -774,6 +776,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 60
 --- !u!1 &431885430
 GameObject:
   m_ObjectHideFlags: 0
@@ -912,6 +915,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &467747117
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1815,6 +1819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!95 &1121706591
 Animator:
   serializedVersion: 7
@@ -2007,6 +2012,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &1159248496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2193,6 +2199,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &1204503446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2379,6 +2386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &1454549601
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2741,6 +2749,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &1812240368
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2927,6 +2936,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &1825545173
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3163,6 +3173,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &1942138777
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3408,6 +3419,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77bb0f626cf24586ae4080957e39985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
+  timeLeft: 0
 --- !u!114 &2106242176
 MonoBehaviour:
   m_ObjectHideFlags: 0
